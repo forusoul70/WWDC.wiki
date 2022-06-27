@@ -23,6 +23,22 @@
 <img width="680" alt="스크린샷 2022-06-27 오후 1 05 27" src="https://user-images.githubusercontent.com/10733969/175857972-630dba3a-09ae-421f-8cfb-beba0291ba46.png">
 
 
+### 성능 관점에서 볼때
+1. GCD thread explosion
+<img width="716" alt="스크린샷 2022-06-27 오후 1 57 23" src="https://user-images.githubusercontent.com/10733969/175863104-8b5d626c-8573-4308-a3fd-ab747f17ca72.png">
+<img width="860" alt="스크린샷 2022-06-27 오후 1 52 58" src="https://user-images.githubusercontent.com/10733969/175862660-082020ef-ba6d-4f98-8a4c-ae3d986d0077.png">
+<img width="860" alt="스크린샷 2022-06-27 오후 1 55 34" src="https://user-images.githubusercontent.com/10733969/175862905-e4a62d16-3258-406a-9cc5-80409a4f445c.png">
+   
+    
+### Now you might ask, what's so bad about having a lot of threads in our application?
+1. 메모리
+<img width="860" alt="스크린샷 2022-06-27 오후 2 08 08" src="https://user-images.githubusercontent.com/10733969/175864264-45929695-07cd-4a86-b719-ab82eaecd0ed.png">
 
+2. 스케줄링
+<img width="860" alt="스크린샷 2022-06-27 오후 2 14 14" src="https://user-images.githubusercontent.com/10733969/175864800-f6096db0-e59c-4d88-88c4-980707b51d82.png">
+
+
+### async/await 의 접근법
+<img width="860" alt="스크린샷 2022-06-27 오후 2 17 34" src="https://user-images.githubusercontent.com/10733969/175865518-c96c61fc-8b76-41bd-8242-f8f7329ff61e.png">
 
 
