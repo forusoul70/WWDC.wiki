@@ -9,7 +9,6 @@ Swift concurrency: Behind the scenes (WWDC 2021 https://developer.apple.com/vide
 1. 순서
 - 서버에서 이미지 데이터를 받아옴
 - 받은 데이터를 view 의 크기에 받게 이미지를 decoding
-- view 에 이미지를 전달 
 - callstak 상으로 fetchThumbnail -> prepareThumbnail
 
 2. 그외 신경써야하는 것 
