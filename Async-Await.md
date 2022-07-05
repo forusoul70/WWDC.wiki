@@ -22,6 +22,14 @@
 <img width="771" alt="스크린샷 2022-06-27 오후 1 08 42" src="https://user-images.githubusercontent.com/10733969/175858243-be5d5159-b1b3-4916-91df-b8d1206bfc2d.png">
 <img width="680" alt="스크린샷 2022-06-27 오후 1 05 27" src="https://user-images.githubusercontent.com/10733969/175857972-630dba3a-09ae-421f-8cfb-beba0291ba46.png">
 
+### What's new in WWDC 2022
+
+![ezgif-3-13cd60fd5d](https://user-images.githubusercontent.com/10733969/177231102-5727f6a2-84f0-4627-a84a-414d7d71624f.gif)
+
+![ezgif-3-878296431f](https://user-images.githubusercontent.com/10733969/177231295-5a3e19d6-05e2-4c41-906d-94720fa9b7ee.gif)
+
+
+
 
 ### 성능 관점에서 볼때
 1. GCD thread explosion
