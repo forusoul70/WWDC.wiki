@@ -14,6 +14,9 @@ Swift concurrency: Behind the scenes (WWDC 2021 https://developer.apple.com/vide
 2. 그외 신경써야하는 것 
 - 각 스텝별로 에러 처리
 
+### synchronous vs asynchronous (by complete handler)
+<img width="780" alt="스크린샷 2022-06-27 오후 12 38 07" src="https://user-images.githubusercontent.com/10733969/175855502-9ff3be23-219b-47e5-a8e5-3291f92e2289.png">
+
 ### asynchronous (by complete handler) 의 문제점
 
 <img width="680" alt="스크린샷 2022-06-27 오후 12 42 01" src="https://user-images.githubusercontent.com/10733969/175855858-35781350-1052-4df5-a850-eb08215ebd1f.png">
