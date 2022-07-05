@@ -1,3 +1,10 @@
+### Session title
+Meet Swift Async Algorithms (WWDC 2022 https://developer.apple.com/videos/play/wwdc2022/110355/). 
+
+
+Swift concurrency: Behind the scenes (WWDC 2021 https://developer.apple.com/videos/play/wwdc2021/10254/)
+
+  
 ### 서버에서 썸네일을 받아 ui 로 그리는 작업을 생각해보자
 1. 순서
 - 서버에서 이미지 데이터를 받아옴 (url session)
