@@ -7,9 +7,10 @@ Swift concurrency: Behind the scenes (WWDC 2021 https://developer.apple.com/vide
   
 ### 서버에서 썸네일을 받아 ui 로 그리는 작업을 생각해보자
 1. 순서
-- 서버에서 이미지 데이터를 받아옴 (url session)
-- 받은 데이터를 view 의 크기에 받게 이미지를 decoding (prepareThumbnail)
+- 서버에서 이미지 데이터를 받아옴
+- 받은 데이터를 view 의 크기에 받게 이미지를 decoding
 - view 에 이미지를 전달 
+- callstak 상으로 fetchThumbnail -> prepareThumbnail
 
 2. 그외 신경써야하는 것 
 - 각 스텝별로 에러 처리
